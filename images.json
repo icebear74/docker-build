@@ -1,0 +1,14 @@
+{
+  "base": {
+    "repository": "debian-trixie-base",
+    "inputs": ["base.sh"]
+  },
+  "images": [
+    {"name": "java-8", "repository": "debian-trixie-java-8", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "8"}},
+    {"name": "java-11", "repository": "debian-trixie-java-11", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "11"}},
+    {"name": "java-17", "repository": "debian-trixie-java-17", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "17"}},
+    {"name": "java-21", "repository": "debian-trixie-java-21", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "21"}},
+    {"name": "java-25", "repository": "debian-trixie-java-25", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "25"}},
+    {"name": "java-27", "repository": "debian-trixie-java-27", "parent": "base", "dockerfile": "Dockerfile.java", "inputs": ["install-java-cas.sh"], "args": {"JAVA_VERSION": "27"}}
+  ]
+}

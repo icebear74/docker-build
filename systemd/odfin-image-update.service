@@ -1,0 +1,11 @@
+[Unit]
+Description=Build and sign updated Odfin images
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/odfin-image-builder
+Environment=DOCKER_CONFIG=/root/.docker
+ExecStart=/bin/bash /opt/odfin-image-builder/build.sh update

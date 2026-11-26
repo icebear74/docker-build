@@ -1,0 +1,10 @@
+[Unit]
+Description=Check Odfin images daily
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
